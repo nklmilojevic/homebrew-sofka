@@ -1,29 +1,29 @@
 class Sofka < Formula
   desc "Kubernetes TUI, reimagined in Rust"
   homepage "https://github.com/nklmilojevic/sofka"
-  version "0.42.1"
+  version "0.42.2"
 
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/nklmilojevic/sofka/releases/download/v#{version}/sofka-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "9dee7cc136e934249db52e25187bc4b2489fd2516170173d71406caf5576cbbc"
+      sha256 "aeedaa6fbfe8dd9b72452d0325ae4cffe0026f5ab0e79512e7805bd1219f70bd"
     end
     on_intel do
       url "https://github.com/nklmilojevic/sofka/releases/download/v#{version}/sofka-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "0112e7fd97a49994dcccd246307ee628f4c228e0ecd9ad811ad6c012fcf1a0ff"
+      sha256 "2378ebce67aa45a73453d2626f501a35522c3539fb5e71834d23a369373fcb90"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nklmilojevic/sofka/releases/download/v#{version}/sofka-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7da8b99f8d624e0942fc3171a0b2c929f547693651b06a82f852171e0d04850d"
+      sha256 "b5ee6708bbd9af7e57a98c617ae95f8add40fbb8db26ab38ff0f20becf273a23"
     end
     on_intel do
       url "https://github.com/nklmilojevic/sofka/releases/download/v#{version}/sofka-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8283b4b9c8d62106d29904be3ecfceab72c380a537a952779588399706ab0876"
+      sha256 "a7fb33b79586da03679c8e5e61a57a56f704532ef9648e084f4962e21c90a4fa"
     end
   end
 
